@@ -19,4 +19,5 @@ Exercicios
 7. Faz uma contagem do número inicial até o final, podendo ser crescente ou decrescente dependendo dos valores digitados.
 
 Linguagem utilizada
+
 JavaScript
