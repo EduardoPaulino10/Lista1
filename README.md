@@ -1,6 +1,6 @@
 Lista 1 - Exercícios de JavaScript
 
-Este repositório contém a Lista 1 de exercícios feitos em JavaScript, usando estruturas de repetição e condições.
+Este repositório é da Lista 1 de exercícios feitos em JavaScript, usando estruturas de repetição e condições.
 
 Exercicios
 
