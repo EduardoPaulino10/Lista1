@@ -2,7 +2,7 @@ Lista 1 - Exercícios de JavaScript
 
 Este repositório contém a Lista 1 de exercícios feitos em JavaScript, usando estruturas de repetição e condições.
 
-Exercícios
+Exercicios
 
 1. Sorteia 20 números entre 0 e 10 e mostra os números sorteados, quantos são maiores que 5 e quantos são divisíveis por 3.
 
